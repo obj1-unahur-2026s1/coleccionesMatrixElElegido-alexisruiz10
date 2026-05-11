@@ -1,9 +1,10 @@
+import matrix.*
 
 
-describe "group of tests " {
-
-  test "test 01" {
-    assert.equals(100, 50+50)
+describe "Neo es el elegido, empieza con 100 de energia, pero cuando salta pierde la mitad de su energia." {
+  test "Neo es el elegido" {
+    assert.equals(neo.esElElegido(), true)
   }
-
-}
+  test "neo empieza con 100 de energia" {
+    assert.equals(neo.energia(), 100)
+  }
